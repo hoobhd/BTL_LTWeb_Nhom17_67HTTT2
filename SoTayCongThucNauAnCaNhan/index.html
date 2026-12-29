@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang chủ — Sổ Tay Công Thức Nấu Ăn Cá Nhân</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="navbar-host"></div>
+
+    <main class="page-main">
+      <div class="container">
+        <!-- Hero Banner & Thanh tìm kiếm nhanh -->
+        <section class="hero">
+          <div>
+            <span class="tag tag-primary" style="margin-bottom: 0.75rem">
+              Sổ tay công thức nấu ăn cá nhân
+            </span>
+            <h1 class="page-title" style="margin-bottom: 0.65rem">
+              Lưu giữ hương vị căn bếp của riêng bạn
+            </h1>
+            <p class="page-subtitle" style="margin-bottom: 1.25rem">
+              Lưu trữ công thức, nguyên liệu, các bước thực hiện, gắn thẻ phân loại (#chay, #nhanh, #ăn sáng) và tự động tính định lượng theo số người ăn.
+            </p>
+
+            <form id="hero-search-form" class="hero-search">
+              <input
+                type="search"
+                id="hero-search-input"
+                class="form-control"
+                placeholder="Tìm món ăn nhanh (vd: Phở, Pasta, Salad, Chicken)..."
+              />
+              <button type="submit" class="btn btn-primary">🔍 Tìm kiếm</button>
+            </form>
+
+            <div class="chip-row" aria-label="Phân loại nhanh">
+              <a href="explore.html?tag=chay" class="chip-btn">🥗 Món chay</a>
+              <a href="explore.html?tag=nhanh" class="chip-btn">⚡ Nhanh (&lt;30p)</a>
+              <a href="explore.html?tag=ăn%20sáng" class="chip-btn">🍳 Ăn sáng</a>
+              <a href="explore.html?tag=món%20chính" class="chip-btn">🍲 Món chính</a>
+              <a href="explore.html?tag=tráng%20miệng" class="chip-btn">🍰 Tráng miệng</a>
+            </div>
+          </div>
+
+          <div class="card" style="background: rgba(255, 255, 255, 0.9)">
+            <h2 class="card-title" style="margin-bottom: 0.65rem">
+              Tính năng chính của trang web
+            </h2>
+            <ul style="margin: 0 0 1rem; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.45rem; font-size: 0.92rem">
+              <li>
+                <strong>Khám phá đa nguồn:</strong> Kết hợp công thức cộng đồng trên Firestore và kho món quốc tế từ TheMealDB API.
+              </li>
+              <li>
+                <strong>Tính định lượng thông minh:</strong> Tăng/giảm số người ăn và tự động quy đổi khối lượng từng nguyên liệu.
+              </li>
+              <li>
+                <strong>Sổ tay cá nhân &amp; Danh sách đi chợ:</strong> Lưu món yêu thích, tự tạo công thức riêng và tổng hợp nguyên liệu cần mua.
+              </li>
+            </ul>
+            <div class="action-group" style="flex-wrap: wrap">
+              <a href="explore.html" class="btn btn-primary btn-sm">Khám phá tất cả →</a>
+              <a href="create-edit.html" class="btn btn-secondary btn-sm">+ Tạo công thức riêng</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Danh sách công thức nổi bật -->
+        <section>
+          <div class="toolbar">
+            <div>
+              <h2 style="margin: 0; font-size: 1.35rem">Công thức nổi bật hôm nay</h2>
+              <p class="page-subtitle" style="margin: 0.2rem 0 0">
+                Tổng hợp động từ Firebase Firestore và TheMealDB API
+              </p>
+            </div>
+            <div class="action-group">
+              <input
+                type="search"
+                id="home-filter-input"
+                class="form-control search-input"
+                placeholder="Lọc nhanh danh sách bên dưới..."
+              />
+              <a href="explore.html" class="btn btn-secondary btn-sm">Xem tất cả</a>
+            </div>
+          </div>
+
+          <div id="home-recipes-container">
+            <div class="state-box">
+              <div class="spinner"></div>
+              <p class="page-subtitle">Đang tải công thức nổi bật...</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        Sổ tay công thức nấu ăn cá nhân • Phát triển ứng dụng web cơ bản • Trường Đại học Thủy Lợi
+      </div>
+    </footer>
+    
+    <script type="module" src="js/index.js"></script>
+  </body>
+</html>
