@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khám phá công thức — Bếp Cá Nhân</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="navbar-host"></div>
+
+    <main class="page-main">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Khám phá kho công thức</h1>
+            <p class="page-subtitle">
+              Tìm kiếm từ kho công thức cộng đồng (Firestore) và thư viện quốc tế TheMealDB API.
+            </p>
+          </div>
+          <a href="favorites.html" class="btn btn-secondary">❤️ Xem danh sách đã lưu</a>
+        </div>
+
+        
+        <section class="card" style="margin-bottom: 1.5rem">
+          <form id="explore-search-form" class="toolbar" style="margin-bottom: 0.85rem">
+            <div class="toolbar-filters">
+              <input
+                type="search"
+                id="explore-search"
+                class="form-control search-input"
+                placeholder="Nhập tên món hoặc từ khóa (vd: Chicken, Pasta, Phở, Chay)..."
+              />
+              <select id="explore-source" class="form-control">
+                <option value="all">Tất cả nguồn</option>
+                <option value="firestore">Cộng đồng (Firestore)</option>
+                <option value="themealdb">TheMealDB API</option>
+              </select>
+              <select id="explore-category" class="form-control">
+                <option value="">Tất cả danh mục</option>
+                <option value="Món chính">Món chính</option>
+                <option value="Ăn sáng">Ăn sáng</option>
+                <option value="Món chay">Món chay</option>
+                <option value="Khai vị">Khai vị</option>
+                <option value="Tráng miệng">Tráng miệng</option>
+                <option value="Đồ uống">Đồ uống</option>
+                <option value="Ăn vặt">Ăn vặt</option>
+              </select>
+              <select id="explore-sort" class="form-control">
+                <option value="default">Mặc định</option>
+                <option value="title">Tên A → Z</option>
+                <option value="time">Thời gian nấu tăng dần</option>
+                <option value="ingredients">Ít nguyên liệu nhất</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary">Tìm kiếm</button>
+          </form>
+
+          <div
+            style="display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap"
+          >
+            <div class="chip-row" id="tag-chips" aria-label="Lọc theo thẻ phân loại">
+              <button type="button" class="chip-btn active" data-tag="">Tất cả thẻ</button>
+              <button type="button" class="chip-btn" data-tag="chay">#chay</button>
+              <button type="button" class="chip-btn" data-tag="nhanh">#nhanh</button>
+              <button type="button" class="chip-btn" data-tag="ăn sáng">#ăn sáng</button>
+              <button type="button" class="chip-btn" data-tag="món chính">#món chính</button>
+              <button type="button" class="chip-btn" data-tag="healthy">#healthy</button>
+              <button type="button" class="chip-btn" data-tag="tráng miệng">#tráng miệng</button>
+            </div>
+            <span class="field-hint" id="explore-count">Đang tải...</span>
+          </div>
+        </section>
+
+        
+        <div id="explore-results">
+          <div class="state-box">
+            <div class="spinner"></div>
+            <p class="page-subtitle">Đang tải danh sách công thức...</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        Sổ tay công thức nấu ăn cá nhân • Phát triển ứng dụng web cơ bản • Trường Đại học Thủy Lợi
+      </div>
+    </footer>
+
+    <script type="module" src="js/explore.js"></script>
+  </body>
+</html>
