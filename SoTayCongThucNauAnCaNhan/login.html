@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng nhập — Bếp Cá Nhân</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="navbar-host"></div>
+
+    <main class="page-main">
+      <div class="container">
+        <div class="auth-wrapper card">
+          <div style="text-align: center; margin-bottom: 1.35rem">
+            <h1 class="page-title" style="font-size: 1.7rem">Đăng nhập</h1>
+            <p class="page-subtitle" style="margin-top: 0.25rem">
+              Truy cập sổ tay công thức cá nhân và đồng bộ dữ liệu trên mọi thiết bị.
+            </p>
+          </div>
+
+          <form id="login-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="login-email">
+                Email <span class="required">*</span>
+              </label>
+              <input
+                type="email"
+                id="login-email"
+                class="form-control"
+                placeholder="ban@example.com"
+                autocomplete="email"
+                required
+              />
+              <span class="field-error" id="err-login-email"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="login-password">
+                Mật khẩu <span class="required">*</span>
+              </label>
+              <div class="input-with-action">
+                <input
+                  type="password"
+                  id="login-password"
+                  class="form-control"
+                  placeholder="Nhập mật khẩu..."
+                  autocomplete="current-password"
+                  required
+                />
+                <button
+                  type="button"
+                  class="input-action-btn"
+                  id="toggle-login-pw"
+                  aria-label="Hiện hoặc ẩn mật khẩu"
+                >
+                  Hiện
+                </button>
+              </div>
+              <span class="field-error" id="err-login-password"></span>
+            </div>
+
+            <span
+              class="field-error"
+              id="login-error"
+              style="display: block; margin-bottom: 0.85rem"
+            ></span>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%" id="login-submit-btn">
+              Đăng nhập
+            </button>
+          </form>
+
+          <p class="page-subtitle" style="text-align: center; margin-top: 1.25rem; font-size: 0.9rem">
+            Chưa có tài khoản?
+            <a href="register.html" style="color: var(--primary); font-weight: 600">
+              Đăng ký ngay →
+            </a>
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        Sổ tay công thức nấu ăn cá nhân • Phát triển ứng dụng web cơ bản • Trường Đại học Thủy Lợi
+      </div>
+    </footer>
+
+    <script type="module" src="js/login.js"></script>
+  </body>
+</html>
