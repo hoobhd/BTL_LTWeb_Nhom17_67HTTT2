@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Công thức đã lưu &amp; Đi chợ — Bếp Cá Nhân</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="navbar-host"></div>
+
+    <main class="page-main">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Bộ sưu tập đã lưu &amp; Tính nguyên liệu</h1>
+            <p class="page-subtitle">
+              Điều chỉnh số người ăn cho từng món yêu thích để tự động tổng hợp danh sách nguyên liệu cần chuẩn bị.
+            </p>
+          </div>
+          <div class="action-group">
+            <a href="explore.html" class="btn btn-secondary">+ Khám phá thêm món</a>
+            <button type="button" class="btn btn-danger-outline" id="clear-all-fav-btn" hidden>
+              Xóa tất cả
+            </button>
+          </div>
+        </div>
+
+        <div id="favorites-sync-note" class="config-banner" style="border-radius: var(--radius-sm); margin-bottom: 1.25rem; padding: 0.65rem 1rem" hidden></div>
+
+        <div id="favorites-state">
+          <div class="state-box">
+            <div class="spinner"></div>
+            <p class="page-subtitle">Đang tải danh sách yêu thích...</p>
+          </div>
+        </div>
+
+        <div id="favorites-layout" class="favorites-layout" hidden>
+       
+          <section style="display: flex; flex-direction: column; gap: 1rem" id="favorites-list"></section>
+
+          
+          <aside class="card" style="position: sticky; top: 86px">
+            <h2 class="card-title">
+              <span>Tổng hợp kế hoạch nấu</span>
+              <button type="button" class="btn btn-secondary btn-sm" id="copy-shopping-btn">
+                📋 Sao chép
+              </button>
+            </h2>
+
+            <div class="detail-meta-grid" style="grid-template-columns: repeat(3, 1fr); margin-top: 0">
+              <div class="meta-pill-box">
+                <div class="field-hint">Số món</div>
+                <strong id="sum-recipes-count">0</strong>
+              </div>
+              <div class="meta-pill-box">
+                <div class="field-hint">Tổng khẩu phần</div>
+                <strong id="sum-total-servings">0 người</strong>
+              </div>
+              <div class="meta-pill-box">
+                <div class="field-hint">Tổng thời gian</div>
+                <strong id="sum-total-time">0 phút</strong>
+              </div>
+            </div>
+
+            <h3 style="margin: 0 0 0.65rem; font-size: 0.98rem">
+              Danh sách nguyên liệu tổng hợp
+            </h3>
+            <ul class="shopping-list" id="shopping-list"></ul>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        Sổ tay công thức nấu ăn cá nhân • Phát triển ứng dụng web cơ bản • Trường Đại học Thủy Lợi
+      </div>
+    </footer>
+
+    <script type="module" src="js/favorites.js"></script>
+  </body>
+</html>
